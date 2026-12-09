@@ -1,0 +1,18 @@
+{
+  "total_trajectories": 120,
+  "trajectories_with_gt_s2": 120,
+  "overall_top1_hits": 120,
+  "overall_top1_acc_pct": 100.0,
+  "single_fault_total": 84,
+  "single_fault_top1_hits": 84,
+  "single_fault_acc_pct": 100.0,
+  "compound_fault_total": 36,
+  "compound_exact_set_hits": 34,
+  "compound_exact_acc_pct": 94.44444444444444,
+  "subsystem_s2_precision_pct": 100.0,
+  "subsystem_s2_recall_pct": 98.74213836477988,
+  "subsystem_s2_f1_pct": 99.36708860759495,
+  "tp": 157,
+  "fp": 0,
+  "fn": 2
+}

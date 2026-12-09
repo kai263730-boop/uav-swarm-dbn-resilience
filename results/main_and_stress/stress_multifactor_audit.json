@@ -1,0 +1,58 @@
+{
+  "unsplit_comm6_eigenvalues": [
+    2.910174329034022,
+    2.679437093712304,
+    0.11096147894874836,
+    0.10089549503755837,
+    0.09950426818956329,
+    0.09902733507807455
+  ],
+  "unsplit_comm6_cumvar": [
+    0.4850290548389818,
+    0.9316019037910124,
+    0.950095483615803,
+    0.9669113994553953,
+    0.9834954441536551,
+    1.0
+  ],
+  "unsplit_comm6_k": 2,
+  "pc1_health_aligned_signs": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+  ],
+  "pc2_health_aligned_signs": [
+    1.0,
+    1.0,
+    1.0,
+    -1.0,
+    -1.0,
+    -1.0
+  ],
+  "pc2_bidirectional_warning_triggered": true,
+  "split_4_subgroups": {
+    "comm_rf": {
+      "lambda1": 2.7896247206160574,
+      "var_ratio": 0.929874906872023,
+      "bidirectional": false
+    },
+    "comm_net": {
+      "lambda1": 2.799979464675689,
+      "var_ratio": 0.9333264882252275,
+      "bidirectional": false
+    },
+    "computing": {
+      "lambda1": 4.506520955979415,
+      "var_ratio": 0.9013041911958768,
+      "bidirectional": false
+    },
+    "energy": {
+      "lambda1": 4.5561483537999585,
+      "var_ratio": 0.911229670759997,
+      "bidirectional": false
+    }
+  }
+}

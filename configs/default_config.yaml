@@ -1,0 +1,36 @@
+seed: 20261124
+paths:
+  raw: data/raw
+  processed: data/processed
+  outputs: outputs
+simulation:
+  train_count: 500
+  test_count: 120
+  horizon: 72
+  regions: 120
+  group_size: 5
+  upper_thresholds: [0.75, 0.43]
+  regime_thresholds: [0.74, 0.40]
+features:
+  variance_target: 0.85
+  reg_covar: 0.01
+  balanced_max_per_state: 6000
+  groups:
+    - {id: communication, subsystem: communication, indices: [0, 1, 2, 3, 4], anchor: 0}
+    - {id: computing, subsystem: computing, indices: [5, 6, 7, 8, 9], anchor: 7}
+    - {id: energy, subsystem: energy, indices: [10, 11, 12, 13, 14], anchor: 10}
+dbn:
+  alpha: 0.3
+  em_max_iter: 50
+  em_tol: 0.0001
+  backend: exact_tensor
+  max_clique_states: 1500000
+  max_memory_mb: 256
+  timeout_seconds: 5
+  on_limit: likelihood_weighting
+  samples: 6000
+plots:
+  language: en
+  dpi: 300
+diagnosis:
+  use_monitoring_evidence: true

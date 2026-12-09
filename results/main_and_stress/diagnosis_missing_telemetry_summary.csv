@@ -1,0 +1,2 @@
+mode,metric,n_pos,n_neg,roc_auc_fwd,fwd_recall_050_pct,fwd_fp_050,roc_auc_inv,inv_recall_050_pct,inv_fp_050,wilcoxon_p
+window,failure_S2,84,84,0.5304705215419501,0.0,0,0.9912131519274376,53.57142857142857,0,8.553276089142603e-16
