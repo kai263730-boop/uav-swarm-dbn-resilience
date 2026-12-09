@@ -1,0 +1,392 @@
+{
+  "link_interference": {
+    "paper_id": "T-001",
+    "scenario": "link_interference",
+    "t_star": 12,
+    "gt_regimes_at_tstar": {
+      "communication": 2,
+      "computing": 0,
+      "energy": 0
+    },
+    "pcs_monitoring": [
+      {
+        "component": "communication_PC1",
+        "failure_probability": 0.9999633063660461
+      },
+      {
+        "component": "computing_PC1",
+        "failure_probability": 4.012707285347454e-12
+      },
+      {
+        "component": "energy_PC1",
+        "failure_probability": 1.439189928754466e-21
+      }
+    ],
+    "pcs_prior_only": [
+      {
+        "component": "communication_PC1",
+        "failure_probability": 0.3193185228728376
+      },
+      {
+        "component": "computing_PC1",
+        "failure_probability": 0.2195211321002051
+      },
+      {
+        "component": "energy_PC1",
+        "failure_probability": 0.36701625524046466
+      }
+    ],
+    "sensors": [
+      {
+        "indicator": "packet_delivery",
+        "indicator_zh": "数据包投递率",
+        "contribution": 0.20029989567733708,
+        "inst_score": 0.1753770419153903
+      },
+      {
+        "indicator": "end_to_end_delay",
+        "indicator_zh": "端到端时延",
+        "contribution": 0.20028946892193936,
+        "inst_score": 0.20488649267122172
+      },
+      {
+        "indicator": "route_hops",
+        "indicator_zh": "路由跳数",
+        "contribution": 0.20028818345008623,
+        "inst_score": 0.19899343507770026
+      },
+      {
+        "indicator": "link_snr",
+        "indicator_zh": "链路信噪比",
+        "contribution": 0.20014965071552465,
+        "inst_score": 0.18603514930359433
+      },
+      {
+        "indicator": "throughput",
+        "indicator_zh": "信道吞吐量",
+        "contribution": 0.19893610760115876,
+        "inst_score": 0.2346711873981395
+      },
+      {
+        "indicator": "memory_use",
+        "indicator_zh": "内存占用率",
+        "contribution": 8.089464163415317e-13,
+        "inst_score": 2.236892493189749e-12
+      },
+      {
+        "indicator": "queue_backlog",
+        "indicator_zh": "任务队列积压度",
+        "contribution": 8.072323759331967e-13,
+        "inst_score": 3.4609993211289765e-18
+      },
+      {
+        "indicator": "cpu_load",
+        "indicator_zh": "CPU 负载率",
+        "contribution": 8.062271388507221e-13,
+        "inst_score": 1.7758045127600245e-12
+      },
+      {
+        "indicator": "recognition_fps",
+        "indicator_zh": "目标识别帧率",
+        "contribution": 8.061489324044775e-13,
+        "inst_score": 3.456354069737711e-18
+      },
+      {
+        "indicator": "sensor_snr",
+        "indicator_zh": "传感器信噪比",
+        "contribution": 7.84152421817526e-13,
+        "inst_score": 3.362044289210591e-18
+      },
+      {
+        "indicator": "node_survival",
+        "indicator_zh": "节点存活率",
+        "contribution": 2.8808280883862115e-22,
+        "inst_score": 2.880828088386212e-22
+      },
+      {
+        "indicator": "discharge_rate",
+        "indicator_zh": "放电速率",
+        "contribution": 2.8804039396096817e-22,
+        "inst_score": 2.8804039396096817e-22
+      },
+      {
+        "indicator": "motor_temperature_rise",
+        "indicator_zh": "电机温升",
+        "contribution": 2.879475994603334e-22,
+        "inst_score": 2.879475994603334e-22
+      },
+      {
+        "indicator": "remaining_charge",
+        "indicator_zh": "集群平均剩余电量",
+        "contribution": 2.878876370459335e-22,
+        "inst_score": 2.878876370459335e-22
+      },
+      {
+        "indicator": "voltage_drop",
+        "indicator_zh": "电池输出电压降",
+        "contribution": 2.8723148944860984e-22,
+        "inst_score": 2.8723148944860984e-22
+      }
+    ]
+  },
+  "rerouting_recovery": {
+    "paper_id": "T-003",
+    "scenario": "rerouting_recovery",
+    "t_star": 32,
+    "gt_regimes_at_tstar": {
+      "communication": 0,
+      "computing": 2,
+      "energy": 1
+    },
+    "pcs_monitoring": [
+      {
+        "component": "communication_PC1",
+        "failure_probability": 7.339679304344476e-11
+      },
+      {
+        "component": "computing_PC1",
+        "failure_probability": 0.9996411686668302
+      },
+      {
+        "component": "energy_PC1",
+        "failure_probability": 5.985396399116607e-08
+      }
+    ],
+    "pcs_prior_only": [
+      {
+        "component": "communication_PC1",
+        "failure_probability": 0.3482566702889334
+      },
+      {
+        "component": "computing_PC1",
+        "failure_probability": 0.25059429061749905
+      },
+      {
+        "component": "energy_PC1",
+        "failure_probability": 0.35735418672288133
+      }
+    ],
+    "sensors": [
+      {
+        "indicator": "memory_use",
+        "indicator_zh": "内存占用率",
+        "contribution": 0.2015238300519278,
+        "inst_score": 0.20268602895179377
+      },
+      {
+        "indicator": "queue_backlog",
+        "indicator_zh": "任务队列积压度",
+        "contribution": 0.2010968302148884,
+        "inst_score": 0.23124285242067227
+      },
+      {
+        "indicator": "cpu_load",
+        "indicator_zh": "CPU 负载率",
+        "contribution": 0.20084640667276224,
+        "inst_score": 0.17695843942271702
+      },
+      {
+        "indicator": "recognition_fps",
+        "indicator_zh": "目标识别帧率",
+        "contribution": 0.2008269239699978,
+        "inst_score": 0.211178513743203
+      },
+      {
+        "indicator": "sensor_snr",
+        "indicator_zh": "传感器信噪比",
+        "contribution": 0.1953471777572539,
+        "inst_score": 0.17757533412844412
+      },
+      {
+        "indicator": "node_survival",
+        "indicator_zh": "节点存活率",
+        "contribution": 1.1980974659559716e-08,
+        "inst_score": 9.550335657840504e-09
+      },
+      {
+        "indicator": "discharge_rate",
+        "indicator_zh": "放电速率",
+        "contribution": 1.1979210682124209e-08,
+        "inst_score": 7.20854357352455e-09
+      },
+      {
+        "indicator": "motor_temperature_rise",
+        "indicator_zh": "电机温升",
+        "contribution": 1.197535148425977e-08,
+        "inst_score": 2.4246538364330867e-08
+      },
+      {
+        "indicator": "remaining_charge",
+        "indicator_zh": "集群平均剩余电量",
+        "contribution": 1.1972857728487435e-08,
+        "inst_score": 1.4113806277549449e-08
+      },
+      {
+        "indicator": "voltage_drop",
+        "indicator_zh": "电池输出电压降",
+        "contribution": 1.1945569436734945e-08,
+        "inst_score": 4.7347401179207015e-09
+      },
+      {
+        "indicator": "packet_delivery",
+        "indicator_zh": "数据包投递率",
+        "contribution": 1.4701909456137092e-11,
+        "inst_score": 1.4701909456137092e-11
+      },
+      {
+        "indicator": "end_to_end_delay",
+        "indicator_zh": "端到端时延",
+        "contribution": 1.4701144137646734e-11,
+        "inst_score": 1.470114413764673e-11
+      },
+      {
+        "indicator": "route_hops",
+        "indicator_zh": "路由跳数",
+        "contribution": 1.4701049784673012e-11,
+        "inst_score": 1.470104978467301e-11
+      },
+      {
+        "indicator": "link_snr",
+        "indicator_zh": "链路信噪比",
+        "contribution": 1.4690881553115288e-11,
+        "inst_score": 1.4690881553115285e-11
+      },
+      {
+        "indicator": "throughput",
+        "indicator_zh": "信道吞吐量",
+        "contribution": 1.4601808111872627e-11,
+        "inst_score": 1.4601808111872627e-11
+      }
+    ]
+  },
+  "node_loss": {
+    "paper_id": "T-005",
+    "scenario": "node_loss",
+    "t_star": 61,
+    "gt_regimes_at_tstar": {
+      "communication": 2,
+      "computing": 0,
+      "energy": 2
+    },
+    "pcs_monitoring": [
+      {
+        "component": "communication_PC1",
+        "failure_probability": 0.6903952162301505
+      },
+      {
+        "component": "computing_PC1",
+        "failure_probability": 1.1031478636000636e-15
+      },
+      {
+        "component": "energy_PC1",
+        "failure_probability": 0.9999193249386983
+      }
+    ],
+    "pcs_prior_only": [
+      {
+        "component": "communication_PC1",
+        "failure_probability": 0.35516093462491016
+      },
+      {
+        "component": "computing_PC1",
+        "failure_probability": 0.2576564398312567
+      },
+      {
+        "component": "energy_PC1",
+        "failure_probability": 0.3541083868141781
+      }
+    ],
+    "sensors": [
+      {
+        "indicator": "node_survival",
+        "indicator_zh": "节点存活率",
+        "contribution": 0.20015396299337412,
+        "inst_score": 0.1817845567541531
+      },
+      {
+        "indicator": "discharge_rate",
+        "indicator_zh": "放电速率",
+        "contribution": 0.20012449401573418,
+        "inst_score": 0.1839787767855073
+      },
+      {
+        "indicator": "motor_temperature_rise",
+        "indicator_zh": "电机温升",
+        "contribution": 0.2000600223205264,
+        "inst_score": 0.21066605806455097
+      },
+      {
+        "indicator": "remaining_charge",
+        "indicator_zh": "集群平均剩余电量",
+        "contribution": 0.20001836167815354,
+        "inst_score": 0.20218055748127975
+      },
+      {
+        "indicator": "voltage_drop",
+        "indicator_zh": "电池输出电压降",
+        "contribution": 0.1995624839309101,
+        "inst_score": 0.2213093758532072
+      },
+      {
+        "indicator": "packet_delivery",
+        "indicator_zh": "数据包投递率",
+        "contribution": 0.13829116419238965,
+        "inst_score": 0.16194697823820012
+      },
+      {
+        "indicator": "end_to_end_delay",
+        "indicator_zh": "端到端时延",
+        "contribution": 0.13828396534619045,
+        "inst_score": 0.13940071000570065
+      },
+      {
+        "indicator": "route_hops",
+        "indicator_zh": "路由跳数",
+        "contribution": 0.13828307783000623,
+        "inst_score": 0.1919839064274846
+      },
+      {
+        "indicator": "link_snr",
+        "indicator_zh": "链路信噪比",
+        "contribution": 0.13818743198317998,
+        "inst_score": 0.13626040880400014
+      },
+      {
+        "indicator": "throughput",
+        "indicator_zh": "信道吞吐量",
+        "contribution": 0.13734957687838417,
+        "inst_score": 0.06080321275476497
+      },
+      {
+        "indicator": "memory_use",
+        "indicator_zh": "内存占用率",
+        "contribution": 2.2239038322398285e-16,
+        "inst_score": 2.2239038322398285e-16
+      },
+      {
+        "indicator": "queue_backlog",
+        "indicator_zh": "任务队列积压度",
+        "contribution": 2.2191917017999046e-16,
+        "inst_score": 2.2191917017999046e-16
+      },
+      {
+        "indicator": "cpu_load",
+        "indicator_zh": "CPU 负载率",
+        "contribution": 2.2164281682025436e-16,
+        "inst_score": 2.2164281682025438e-16
+      },
+      {
+        "indicator": "recognition_fps",
+        "indicator_zh": "目标识别帧率",
+        "contribution": 2.216213168034429e-16,
+        "inst_score": 2.216213168034429e-16
+      },
+      {
+        "indicator": "sensor_snr",
+        "indicator_zh": "传感器信噪比",
+        "contribution": 2.1557417657239296e-16,
+        "inst_score": 2.1557417657239296e-16
+      }
+    ]
+  }
+}
